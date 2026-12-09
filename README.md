@@ -1,4 +1,4 @@
-# ee335_load_estimation_project
+# load_estimation_project
 # Project Overview
 This repository includes scripts and data used for my EE 335 Honors Project. Completed in Fall '26.
 
